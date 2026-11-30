@@ -22,6 +22,12 @@ const nextConfig = {
     // Only Supabase Storage. Leaving this open to `**` turns the Next image
     // optimizer into a public image proxy for any origin.
     remotePatterns: [
+      // The Mumbai project since the region move (2026-11-30); the Sydney one stays until no stored address names it.
+      {
+        protocol: 'https',
+        hostname: 'fjvwzcvaycjbzazcfpkj.supabase.co',
+        pathname: '/storage/v1/object/public/**',
+      },
       {
         protocol: 'https',
         hostname: 'vxdhhgdfubqedfpwfyrb.supabase.co',
