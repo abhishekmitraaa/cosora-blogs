@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
-import cosoraLogo from '../../../public/cosora-logo.png';
+import cosoraLogo from '../../../public/cosora-logo.svg';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { JsonLd } from '@/components/JsonLd';

@@ -1,7 +1,7 @@
 import Image from 'next/image';
 // Static import: with basePath set, a string src leaves the optimizer's `url`
 // param unprefixed and the request 404s. A static import resolves correctly.
-import cosoraLogo from '../../public/cosora-logo.png';
+import cosoraLogo from '../../public/cosora-logo.svg';
 import Link from 'next/link';
 import type { Category } from '@/lib/posts';
 import { MARKETPLACE } from '@/lib/site';
