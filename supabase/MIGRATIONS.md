@@ -2,7 +2,7 @@
 
 **This folder is one of three.** `cosora-blogs`, `textile-spark-net` and
 `Cosora-Admin` each hold a `supabase/migrations/` directory, and all three apply
-to the same Supabase project (`vxdhhgdfubqedfpwfyrb`).
+to the same Supabase project (`fjvwzcvaycjbzazcfpkj`).
 
 This repo owns only the two migrations that created the Journal's tables:
 

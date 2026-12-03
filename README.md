@@ -98,7 +98,7 @@ directly.
 
 ## Supabase
 
-Shared project `vxdhhgdfubqedfpwfyrb`. **Anon key only, read-only.** There is deliberately
+Shared project `fjvwzcvaycjbzazcfpkj`. **Anon key only, read-only.** There is deliberately
 no service-role key in this repo and no write path of any kind.
 
 Two migrations in `supabase/migrations/`, both already applied:
